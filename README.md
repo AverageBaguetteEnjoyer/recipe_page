@@ -17,8 +17,8 @@ Desktop view (1920px wide)
 
 ## Links
 
-- Solution URL: 
-- Live Site URL: 
+- Solution URL: https://www.frontendmentor.io/solutions/recipe-page-j7OX07Aic1
+- Live Site URL: https://recipe-page-abe.netlify.app
 
 ## Author
 
