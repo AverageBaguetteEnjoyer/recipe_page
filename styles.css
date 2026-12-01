@@ -1,0 +1,182 @@
+:root {
+    --bg-body: oklch(92.927% 0.02409 67.43);
+    --bg-article: oklch(100% 0.00011 271.152);
+    --bg-section-prep: oklch(98.344% 0.01002 344.792);
+    --clr-font-main: oklch(45.904% 0.01846 67.28);
+    --clr-font-secondary: oklch(46.724% 0.09184 38.302);
+    --clr-font-prep-heading: oklch(41.173% 0.12063 355.042);
+    --clr-font-main-heading: oklch(30.36% 0.00559 55.981);
+    --clr-horizontal-line: oklch(90.06% 0.01037 67.475);
+    --font-family-main: "Outfit", sans-serif;
+    --font-family-secondary: "Young Serif", serif;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg-body);
+    font-family: var(--font-family-main);
+}
+
+main {
+    display: grid;
+    justify-content: center;
+}
+
+ul,
+ol {
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+li {
+    padding-left: 1rem;
+}
+
+li::marker {
+    color: var(--clr-font-secondary);
+    font-weight: 700;
+}
+
+strong {
+    font-weight: 700;
+}
+
+figure {
+    margin-bottom: 2.5rem;
+}
+
+img {
+    display: block;
+    width: 100%;
+    border-radius: .75rem;
+}
+
+.recipe {
+    margin: 8rem 0;
+    max-width: 46rem;
+    padding: 2.5rem;
+    background: var(--bg-article);
+    color: var(--clr-font-main);
+    border-radius: 24px;
+    line-height: 1.5;
+}
+
+h1,
+h2 {
+    font-family: var(--font-family-secondary);
+    font-weight: 400;
+    line-height: 1;
+}
+
+h1 {
+    color: var(--clr-font-main-heading);
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: var(--clr-font-secondary);
+    font-size: 1.75rem;
+}
+
+hr {
+    display: block;
+    border: none;
+    height: .0625rem;
+    margin: 2rem 0;
+    border-color: var(--clr-horizontal-line);
+    background-color: var(--clr-horizontal-line);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+}
+
+section:not(.prep) {
+    gap: 1.5rem;
+}
+
+.prep {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: var(--bg-section-prep);
+    border-radius: 12px;
+    gap: 1rem;
+}
+
+.prep h2 {
+    color: var(--clr-font-prep-heading);
+    font-size: 1.25rem;
+    font-family: var(--font-family-main);
+    font-weight: 600;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+tr {
+    text-align: left;
+}
+
+tr:not(:last-child) {
+    border-bottom: 1px solid var(--clr-horizontal-line);
+}
+
+th {
+    padding: .75rem 0 .75rem 2rem;
+    font-weight: 400;
+}
+
+td {
+    padding: .75rem 2rem .75rem 0;
+    color: var(--clr-font-secondary);
+    font-weight: 700;
+}
+
+tr:first-child :is(th, td) {
+    padding-top: 0;
+}
+
+tr:last-child :is(th, td) {
+    padding-bottom: 0;
+}
+
+@media (max-width: 31.25rem) {
+    .recipe {
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+    }
+
+    img {
+        border-radius: 0;
+    }
+
+    figure {
+        margin-bottom: 0;
+    }
+
+    h1 {
+        font-size: 2.25rem;
+    }
+
+    .recipe__text-content {
+        padding: 2.5rem 2rem;
+    }
+}
