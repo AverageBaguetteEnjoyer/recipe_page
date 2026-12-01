@@ -91,8 +91,8 @@ hr {
     display: block;
     height: .0625rem;
     margin: 2rem 0;
-    border: 1px var(--clr-horizontal-line);
-    background-color: var(--clr-horizontal-line);
+    border: none;
+    background: var(--clr-horizontal-line);
 }
 
 header {
